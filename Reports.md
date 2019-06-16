@@ -4,12 +4,13 @@ of Contents
 * [Coding Period](#coding-period)
  * [Week 1](#week-1)
  * [Week 2](#week-2)
+ * [Week 3](#week-3)
 
 ## Introduction
 In this section I will keep a weekly report, to keep track of the tool's progress. As part of GSoC 2019, the project followed a strict timeline of a 20 day long bonding period and a 12 weeks long coding period. The bonding period spawned from 6/5 to 26/5, while the coding period lasted from 27/5 to 27/8.
 
 ## Community Bonding Period
-At the beginning this period, I had a meeting with my mentors in which we clarified the goals of the project and we discussed about the tools that I would use.
+At the beginning of this period, I had a meeting with my mentors in which we clarified the goals of the project and we discussed about the tools that I would use.
 
 Throughout the rest of the bonding period, I read the documentation of the packages, the libraries and the frameworks I would use and I created a basic, testing app with a readability indices extraction feature.
 
@@ -20,3 +21,8 @@ During the first week (27/5-2/6) I had a meeting with my mentors where we organi
 
 ### Week 2
 ***
+During the second week (3/6-9/6) I had a meeting with one of my mentors to clarify some things about the readability indices. Considering the app, I implemented a way to store user data and settings (window position, window size and system paths of important executables). Moreover, I've added a side navigation bar and I did an overall component reorganization to have further scalability and flexibility. Finally, I included lexical diversity indices and I added a results tab which displays the scripts' output.
+
+### Week 3
+***
+During the third week (10/6-16/6) I fixed some issues with the results tab (support for multiple files, async execution) and I worked on data storage and management. More specifically, I set up a MongoDB database in order to store and access the scripts' results and integrated it fully to the application. Also, I've added some style, using CSS.
