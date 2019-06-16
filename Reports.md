@@ -1,4 +1,4 @@
-of Contents
+Table of Contents
 * [Introduction](#introduction)
 * [Community Bonding Period](#community-bonding-period)
 * [Coding Period](#coding-period)
