@@ -1,11 +1,8 @@
 Table of Contents
 * [Introduction](#introduction)
-* [Project Goals](#project-goals)
-* [Community Bonding Period](#community-bonding-period)
-* [Coding Period](#coding-period)
- * [Week 1](#week-1)
- * [Week 2](#week-2)
- * [Week 3](#week-3)
+* [Project Goals](#project-goal)
+* [Tool Architecture](#tool-architecture)
+
 
 ## Introduction
 The text data that is available online is enormous and is increasing, accelerated,
