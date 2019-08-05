@@ -11,6 +11,7 @@ Table of Contents
  * [Week 7](#week-7)
  * [Week 8](#week-8)
  * [Week 9](#week-9)
+ * [Week 10](#week-10)
 
 ## Introduction
 In this section I will keep a weekly report, to keep track of the tool's progress. As part of GSoC 2019, the project followed a strict timeline of a 20 day long bonding period and a 12 weeks long coding period. The bonding period spawned from 6/5 to 26/5, while the coding period lasted from 27/5 to 27/8.
@@ -61,4 +62,4 @@ During the ninth week (22/7-28/7), I added a way to display the lists of tokens 
 
 ### Week 10
 ***
-During the ninth week (29/7-4/7), I worked on the styling and visual customization of the app.
+During the tenth week (29/7-4/8), I worked on the styling and visual customization of the app.
