@@ -7,6 +7,10 @@ Table of Contents
  * [Week 3](#week-3)
  * [Week 4](#week-4)
  * [Week 5](#week-5)
+ * [Week 6](#week-6)
+ * [Week 7](#week-7)
+ * [Week 8](#week-8)
+ * [Week 9](#week-9)
 
 ## Introduction
 In this section I will keep a weekly report, to keep track of the tool's progress. As part of GSoC 2019, the project followed a strict timeline of a 20 day long bonding period and a 12 weeks long coding period. The bonding period spawned from 6/5 to 26/5, while the coding period lasted from 27/5 to 27/8.
@@ -36,3 +40,25 @@ During the fourth week (17/6-23/6), I added the vocabulary list to the database 
 ### Week 5
 ***
 During the fifth week (24/6-30/6), I decided to integrate a UI framework. More specifically, I've done the necessary actions and adaptions to include Material-UI framework to the tool, while keeping the same functionality. Additionally, I added documentation and comments and made some structural changes in order for the app to be ready for the first evaluation.
+
+From this point onward, my weekly work routine contained many bug fixes and issue solving that are not explicitly written down.
+
+### Week 6
+***
+During the sixth week (1/7-7/7), I adapted the result page to display only the selected indices and I worked on the files tab, adding checkboxes for file selection and storing file data in the database.
+
+### Week 7
+***
+During the seventh week (8/7-14/7), I added a delete button for input files in order to permanently remove a file from the database, I implemented sorting for both input and results table and created a basic console component for message output.
+
+### Week 8
+***
+During the eighth week (15/7-21/7), I implemented a way to export the calculated results in json and csv format. Additionally, I finished the console component and integrated it to the app.
+
+### Week 9
+***
+During the ninth week (22/7-28/7), I added a way to display the lists of tokens and of the vocabulary of each text. Also, I made a full rework of the custom script tab by making a proper custom script builder and by saving script information for future uses.
+
+### Week 10
+***
+During the ninth week (29/7-4/7), I worked on the styling and visual customization of the app.
