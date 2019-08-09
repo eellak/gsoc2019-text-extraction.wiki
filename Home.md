@@ -1,14 +1,17 @@
-## Welcome
-Welcome to the gsoc2019-text-extraction wiki! As this project is part of the Google Summer of Code 2019 program, here you will find the tool's documentation and weekly reports about my progress.
+Welcome to the gsoc2019-text-extraction wiki!
 
-### Documentation
+This project is part of the Google Summer of Code 2019 program and is developed under the supervision of Open Technologies Alliance - GFOSS. 
 
-The documentation can be found [[here|Documentation]].
+In this wiki, you will find the documentation of the tool, information about the project and weekly reports about my progress.
 
-### Reports
-
-Weekly reports are [[here|Reports]].
-
-### Versions
-
-Versions are [[here|Version]].
+# Table of Contents
+- **Introduction**
+  - [Home](https://github.com/eellak/gsoc2019-text-extraction/wiki)
+  - [About](https://github.com/eellak/gsoc2019-text-extraction/wiki/About)
+- **Development**  
+  - [Text Processing](https://github.com/eellak/gsoc2019-text-extraction/wiki/Text-Processing)
+  - [Application Environment](https://github.com/eellak/gsoc2019-text-extraction/wiki/Environment)
+  - [Development Framework](https://github.com/eellak/gsoc2019-text-extraction/wiki/Development-Framework)
+  - [Database](https://github.com/eellak/gsoc2019-text-extraction/wiki/Database)
+- **Progress**
+  - [Weekly Reports](https://github.com/eellak/gsoc2019-text-extraction/wiki/Reports)
