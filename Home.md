@@ -10,7 +10,7 @@ In this wiki, you will find the documentation of the tool, information about the
   - [About](https://github.com/eellak/gsoc2019-text-extraction/wiki/About)
 - **Development**  
   - [Text Processing](https://github.com/eellak/gsoc2019-text-extraction/wiki/Text-Processing)
-  - [Application Environment](https://github.com/eellak/gsoc2019-text-extraction/wiki/Environment)
+  - [Application Environment](https://github.com/eellak/gsoc2019-text-extraction/wiki/Application-Environment)
   - [Development Framework](https://github.com/eellak/gsoc2019-text-extraction/wiki/Development-Framework)
   - [Database](https://github.com/eellak/gsoc2019-text-extraction/wiki/Database)
 - **Progress**
