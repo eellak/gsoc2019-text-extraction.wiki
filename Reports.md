@@ -32,11 +32,11 @@ During the second week (3/6-9/6), I had a meeting with one of my mentors to clar
 
 ### Week 3
 ***
-During the third week (10/6-16/6), I fixed some issues with the results tab (support for multiple files, async execution) and I worked on data storage and management. More specifically, I set up a MongoDB database in order to store and access the scripts' results and integrated it fully to the application. Also, I've added some style, using CSS.
+During the third week (10/6-16/6), I fixed some issues with the results tab (support for multiple files, async execution) and I worked on data storage and management. More specifically, I set up a MongoDB database in order to store and access the scripts' results and integrated it fully to the application, by properly modifying the scripts' results format. Also, I've added some style, using CSS.
 
 ### Week 4
 ***
-During the fourth week (17/6-23/6), I added the vocabulary list to the database and I included some additional indices like entropy and normalized entropy to the tool. Also, since the tokens and the vocabulary of a text are so crucial to the rest of the analysis, I made their calculation compulsory.
+During the fourth week (17/6-23/6), I added the vocabulary list to the database and I included some additional indices like entropy and normalized entropy to the tool, by creating the "miscellaneous" tab. Also, since the tokens and the vocabulary of a text are so crucial to the rest of the analysis, I made their calculation compulsory, which means that these features are extracted regardless of the other selected indices.
 
 ### Week 5
 ***
@@ -46,20 +46,24 @@ From this point onward, my weekly work routine contained many bug fixes and issu
 
 ### Week 6
 ***
-During the sixth week (1/7-7/7), I adapted the result page to display only the selected indices and I worked on the files tab, adding checkboxes for file selection and storing file data in the database.
+During the sixth week (1/7-7/7), I adapted the result page to display only the selected indices, as before it showed every index that was stored in the database. I also worked on the files tab, adding checkboxes for file selection and storing additional file data, like size and last modified date, in the database. That data could later be used for workload optimization.
 
 ### Week 7
 ***
-During the seventh week (8/7-14/7), I added a delete button for input files in order to permanently remove a file from the database, I implemented sorting for both input and results table and created a basic console component for message output.
+During the seventh week (8/7-14/7), I added a delete button for every files in files tab, in order to permanently remove a file from the database, I implemented sorting for both input and results tables, by sending to the database the wanted order of the provided results and I created a basic "console-like" component for message output.
 
 ### Week 8
 ***
-During the eighth week (15/7-21/7), I implemented a way to export the calculated results in json and csv format. Additionally, I finished the console component and integrated it to the app.
+During the eighth week (15/7-21/7), I implemented a way to export the calculated results in json and csv format, adapting the result data accordingly. Also, I worked on the console component, so that it scrolls to the newest added message, added some console messages in various app phases and integrated it to the app. Finally, I moved the addition of filepaths as scripts' arguments, from the selection of the script to its execution, in order to solve sync problems (the scripts were executed upon the files that were selected at the moment they were chosen and not the currently selected files).
 
 ### Week 9
 ***
-During the ninth week (22/7-28/7), I added a way to display the lists of tokens and of the vocabulary of each text. Also, I made a full rework of the custom script tab by making a proper custom script builder and by saving script information for future uses.
+During the ninth week (22/7-28/7), I worked on the results tab, preserving the results on tab change, adding a way to efficiently display the lists of tokens and of the vocabulary of each text. Also, I made a full rework of the custom script tab by making a proper custom script builder and by saving script information for future uses.
 
 ### Week 10
 ***
-During the tenth week (29/7-4/8), I worked on the styling and visual customization of the app.
+During the tenth week (29/7-4/8), I worked on the styling and visual customization of the app, adding dev tools toggle button, creating a theme for the app. Also, I added text as an export option.
+
+### Week 11
+***
+During the tenth week (5/8-11/8), I finished styling, making the app fully responsive to window width and height changes. I changed the database operation for result addition, in order to achieve better performance and to solve some sync issues. Also, I made it so that the database returns null values for missing field, instead of not returning them at all.
