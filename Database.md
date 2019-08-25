@@ -3,7 +3,7 @@ The database is used to store various program and user data, like indices types,
 # SQL or NoSQL database
 A design dilemma that arose, in the beginning, was if the database was going to be SQL or NoSQL.
 
-Taking into consideration the strong points of each type, the second option was selected, since the data would be mainly semi-structured (as seen in corpus collection, in which some books may lack some indices or whole indices categories) and to make use of the scalability and flexibility that it provides.
+Taking into consideration the strong points of each type, the second option was selected, since the data would be mainly semi-structured (as seen in corpus collection, in which some books may lack some indices or whole indices categories) and in order to make use of the scalability and flexibility it provides.
 
 The exact database that is being used is [MongoDB](https://www.mongodb.com/).
 
