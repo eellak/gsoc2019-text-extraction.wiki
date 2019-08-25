@@ -4,10 +4,11 @@ This project is part of the Google Summer of Code 2019 program and is developed 
 
 In this wiki, you will find the documentation of the tool, information about the project and weekly reports about my progress.
 
-# Table of Contents-
+# Table of Contents
 - **Introduction**
   - [Home](https://github.com/eellak/gsoc2019-text-extraction/wiki)
   - [About](https://github.com/eellak/gsoc2019-text-extraction/wiki/About)
+  - [Installation/Operation](https://github.com/eellak/gsoc2019-text-extraction/wiki/Installation-Operation)
 - **Development**  
   - [Text Processing](https://github.com/eellak/gsoc2019-text-extraction/wiki/Text-Processing)
   - [Application Environment](https://github.com/eellak/gsoc2019-text-extraction/wiki/Application-Environment)
